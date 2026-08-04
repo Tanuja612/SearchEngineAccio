@@ -1,0 +1,6 @@
+com\Accio\DatabaseConnection.class
+com\Accio\SearchResult.class
+com\Accio\HistoryResult.class
+com\Accio\Search.class
+com\Accio\SearchNew.class
+com\Accio\History.class
